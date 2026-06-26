@@ -1,0 +1,75 @@
+BARKOD NUMARASI     STOK SAYISI         UCRET               ILAC ADI
+1111111             35                  45                  PAROL
+1111112             25                  65                  PAROL PLUS
+1111233             34                  55                  DEXFORTE
+1455768             100                 100                 CALPOL
+1788908             4                   120                 NEXIUM
+0000000             23                  70                  MAJEZIK
+6666666             22                  34                  ALVERES
+1239066             56                  12                  IBRAMINAL-COLD
+2222222             67                  134                 COLD
+6767676             45                  45                  THERAFLU
+
+
+
+18/05/2024          19/05/2024          20/05/2024          21/05/2024          22/05/2024
+GOKPINAR ECZ.       TASKIN ECZ.         MERVE ECZ.          YUNAK ECZ.          OZ ECZ.
+
+23/05/2024          24/05/2024          25/05/2024          26/05/2024          27/05/2024
+OZ ECZ.             YUNAK ECZ.          MERVE ECZ.          TASKIN ECZ.         GOKPINAR ECZ.
+
+28/05/2024          29/25/2024          30/05/2024          31/05/2024          01/06/2024
+MERVE ECZ.          GOKPINAR ECZ.       TASKIN ECZ.         OZ ECZ.             YUNAK ECZ.
+
+02/06/2024          03/06/2024          04/06/2024          05/06/2024          06/06/2024
+YUNAK ECZ.          OZ ECZ.             GOKPINAR ECZ.       MERVE ECZ.          TASKIN ECZ.
+
+
+
+                      PAZARTESI       SALI          CARSAMBA       PERSEMBE      CUMA         CUMARTESI       PAZAR
+              SABAH   10.15-12.30     09.00-13.00   08.30-13.00    10.00-14.00   09.30-12.30  10.00-14.30     09.00-13.00
+DR.ELANUR USSEN
+              AKSAM   18.00-20.30     19.00-21.00   22.00-00.00    19.30-00.00   21.00-00.30  21.00-22.00     19.00-00.00
+
+                      PAZARTESI       SALI          CARSAMBA       PERSEMBE      CUMA         CUMARTESI       PAZAR
+              SABAH   10.15-12.30     09.00-13.00   08.30-13.00    10.00-14.00   09.30-12.30  10.00-14.30     09.00-13.00
+DR.BERAT USSEN
+              AKSAM   18.00-20.30     19.00-21.00   22.00-00.00    19.30-00.00   21.00-00.30  21.00-22.00     19.00-00.00
+
+                      PAZARTESI       SALI          CARSAMBA       PERSEMBE      CUMA         CUMARTESI       PAZAR
+              SABAH   10.15-12.30     09.00-13.00   08.30-13.00    10.00-14.00   09.30-12.30  10.00-14.30     09.00-13.00
+DR.ABDULLAH USSEN
+              AKSAM   18.00-20.30     19.00-21.00   22.00-00.00    19.30-00.00   21.00-00.30  21.00-22.00     19.00-00.00
+
+                      PAZARTESI       SALI          CARSAMBA       PERSEMBE      CUMA         CUMARTESI       PAZAR
+              SABAH   10.15-12.30     09.00-13.00   08.30-13.00    10.00-14.00   09.30-12.30  10.00-14.30     09.00-13.00
+DR.ELIFNUR USSEN
+              AKSAM   18.00-20.30     19.00-21.00   22.00-00.00    19.30-00.00   21.00-00.30  21.00-22.00     19.00-00.00
+
+
+
+
+
+
+
+TC                  AD-SOYAD            TELEFON             DOGUM TARIHI        CINSIYET            YASADIGI YER        HASTANIN YASI       
+10475259766         ELANUR USSEN        5467322626          24-10-2005          KIZ                 KONYA               18
+
+YUKARDIDA BILGISI VERILEN HASTAYA AIT YAPILAN TESTIN SONUC GIRISI ASAGIDAKI GIBIDIR...
+HAMILELIK TESTI SONUCUNUZ---> +
+
+
+TC                  AD-SOYAD            TELEFON             DOGUM TARIHI        CINSIYET            YASADIGI YER        HASTANIN YASI       
+10475259666         SEMRA USSEN         5454787878          17-04-1986          KIZ                 ISTANBUL            38
+
+YUKARDIDA BILGISI VERILEN HASTAYA AIT YAPILAN TESTIN SONUC GIRISI ASAGIDAKI GIBIDIR...
+KAN GRUBU TESTI SONUCUNUZ--->A0(-)
+
+
+TC                  AD-SOYAD            TELEFON             DOGUM TARIHI        CINSIYET            YASADIGI YER        HASTANIN YASI       
+10475259888         BERAT USSEN         5467322625          24-04-2014          ERKEK               ESKISEHIR           10
+
+YUKARDIDA BILGISI VERILEN HASTAYA AIT YAPILAN TESTIN SONUC GIRISI ASAGIDAKI GIBIDIR...
+COVID-19 TESTI SONUCUNUZ---> -
+
+

@@ -1,0 +1,7 @@
+TC                  AD-SOYAD            TELEFON             DOGUM TARIHI        CINSIYET            YASADIGI YER        HASTANIN YASI       
+10475259888         BERAT USSEN         5467322625          24-04-2014          ERKEK               ESKISEHIR           10
+10475259444         ELIFNUR USSEN       5468972323          24-05-2010          KIZ                 YUNAK               13
+10475259666         SEMRA USSEN         5454787878          17-04-1986          KIZ                 ISTANBUL            38
+10475259333         OZHAN USSEN         5457891114          01-04-1984          ERKEK               EDIRNE              40
+10475259766         ELANUR USSEN        5467322626          24-10-2005          KIZ                 KONYA               18
+10475259999         EFE USSEN           5444787979          14-10-2014          ERKEK               YUNAK               9
